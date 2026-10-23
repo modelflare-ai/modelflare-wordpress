@@ -4,7 +4,7 @@ Tags: ai, llm, openai, claude, gemini
 Requires at least: 7.0
 Tested up to: 7.0
 Requires PHP: 8.0
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -12,10 +12,10 @@ Adds Modelflare to the WordPress AI Client: one Smart API Key for every text mod
 
 == Description ==
 
-Modelflare is an OpenAI-compatible AI API gateway. This plugin registers Modelflare as a provider for the WordPress 7.0 AI Client, so plugins built on the AI Client can use GPT, Claude, Gemini and the other text models available to your Modelflare account.
+Modelflare is an AI API gateway. This plugin registers its OpenAI-compatible chat route as a provider for the WordPress 7.0 AI Client, so plugins built on the AI Client can use compatible GPT, Claude, Gemini and other text models available to your Modelflare account.
 
 * One Smart API Key for every model available to your account; new models work without editing the key.
-* The model list is read from your key's `GET /v1/models`.
+* The model list is read from your key's `GET /v1/models?scope=authorized`.
 * Global (`https://modelflare.dev/v1`) or China (`https://origin.modelflare.dev/v1`) endpoint.
 * Routing across groups, fallback and the routing strategy are handled by the Smart API Key on the server.
 
@@ -31,7 +31,7 @@ Get a Smart API Key: [sign up](https://modelflare.dev/sign-up?utm_source=wordpre
 
 = Which models can I use? =
 
-Every text model your key lists at `GET /v1/models`. A Smart API Key covers the public groups and the groups unlocked on your account; a regular key covers only its own group.
+Every text model with the `openai` endpoint in your key's `GET /v1/models?scope=authorized` response. A Smart API Key covers the public groups and the groups unlocked on your account; a regular key covers only its own group.
 
 = Where do I see usage and cost? =
 
@@ -44,6 +44,9 @@ This plugin connects to the Modelflare API to list models and to generate text w
 The service is provided by Havenbyte LLC: [Terms of Service](https://modelflare.dev/terms), [Privacy Policy](https://modelflare.dev/privacy-policy).
 
 == Changelog ==
+
+= 0.1.1 =
+* Prefer server-classified text models and stop advertising advanced options that are not universal across models.
 
 = 0.1.0 =
 * Modelflare provider for the WordPress AI Client with text generation.
