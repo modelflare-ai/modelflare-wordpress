@@ -32,7 +32,7 @@ class ModelflareProvider extends AbstractApiProvider {
 				return new ModelflareTextGenerationModel( $model_metadata, $provider_metadata );
 			}
 		}
-		throw new RuntimeException( sprintf( 'Unsupported Modelflare model: %s', $model_metadata->getId() ) );
+		throw new RuntimeException( 'The selected Modelflare model does not support text generation.' );
 	}
 
 	protected static function createProviderMetadata(): ProviderMetadata {

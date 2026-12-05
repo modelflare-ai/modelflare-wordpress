@@ -3,7 +3,7 @@
  * Plugin Name:       Modelflare AI Provider
  * Plugin URI:        https://modelflare.dev/sign-up?utm_source=wordpress&utm_medium=plugin&utm_campaign=integrations
  * Description:       Adds Modelflare's OpenAI-compatible text models to the WordPress AI Client with one Smart API Key.
- * Version:           0.1.1
+ * Version:           0.1.2
  * Requires at least: 7.0
  * Requires PHP:      8.0
  * Author:            Havenbyte LLC
@@ -11,14 +11,13 @@
  * License:           MIT
  * License URI:       https://opensource.org/licenses/MIT
  * Text Domain:       modelflare
- * Domain Path:       /languages
  *
  * @package Modelflare
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MODELFLARE_VERSION', '0.1.1' );
+define( 'MODELFLARE_VERSION', '0.1.2' );
 define( 'MODELFLARE_PLUGIN_FILE', __FILE__ );
 
 require_once __DIR__ . '/includes/settings.php';

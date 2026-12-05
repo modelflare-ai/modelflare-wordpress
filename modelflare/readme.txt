@@ -2,9 +2,9 @@
 Contributors: modelflare
 Tags: ai, llm, openai, claude, gemini
 Requires at least: 7.0
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 0.1.1
+Stable tag: 0.1.2
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -44,6 +44,10 @@ This plugin connects to the Modelflare API to list models and to generate text w
 The service is provided by Havenbyte LLC: [Terms of Service](https://modelflare.dev/terms), [Privacy Policy](https://modelflare.dev/privacy-policy).
 
 == Changelog ==
+
+= 0.1.2 =
+* Fix automatic model selection in the WordPress AI Client by declaring text input and output support.
+* Confirm WordPress 7.1 compatibility and correct plugin metadata.
 
 = 0.1.1 =
 * Prefer server-classified text models and stop advertising advanced options that are not universal across models.
