@@ -7,6 +7,7 @@
 
 namespace Modelflare;
 
+use WordPress\AiClient\Messages\Enums\ModalityEnum;
 use WordPress\AiClient\Providers\Http\DTO\Request;
 use WordPress\AiClient\Providers\Http\DTO\Response;
 use WordPress\AiClient\Providers\Http\Enums\HttpMethodEnum;
@@ -40,6 +41,8 @@ class ModelflareModelMetadataDirectory extends AbstractOpenAiCompatibleModelMeta
 
 		$capabilities = array( CapabilityEnum::textGeneration(), CapabilityEnum::chatHistory() );
 		$options      = array(
+			new SupportedOption( OptionEnum::inputModalities(), array( array( ModalityEnum::text() ) ) ),
+			new SupportedOption( OptionEnum::outputModalities(), array( array( ModalityEnum::text() ) ) ),
 			new SupportedOption( OptionEnum::maxTokens() ),
 			new SupportedOption( OptionEnum::outputMimeType(), array( 'text/plain' ) ),
 			new SupportedOption( OptionEnum::customOptions() ),
